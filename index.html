@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Godspeed Digital — Premium Digital Craftsmanship</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom Cursor for that 'satisfying' feel -->
+  <div class="cursor-outer" id="cursorOuter"></div>
+  <div class="cursor-inner" id="cursorInner"></div>
+
+  <!-- ── Navigation ──────────────────────────────────────────────────── -->
+  <nav class="glass-nav">
+    <div class="nav-container">
+      <div class="logo">GODSPEED <span class="dot">.</span></div>
+      <div class="nav-links">
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#contact" class="nav-btn-link">Contact Us</a>
+        <!-- Low-key Theme Toggle -->
+        <button id="themeToggle" class="theme-toggle" title="Toggle Theme">
+          <span class="theme-icon"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Hero Section ────────────────────────────────────────────────── -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <h1 class="reveal-text">Your Digital <br> <span class="accent">Presence, Perfected.</span></h1>
+      <p class="hero-sub reveal-delay">We specialize in fast-tracking your entry into the digital world. Whether you're a professional, a brand, or an athlete—we build the flagship website that defines who you are online.</p>
+      <div class="scroll-indicator reveal-delay-2">
+        <span class="scroll-line"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Work Section ────────────────────────────────────────────────── -->
+  <section id="work" class="work-section">
+    <div class="container">
+      <div class="section-badge">01 — SELECTED WORK</div>
+      <div class="project-grid">
+
+        <!-- Case Study 1: Maidaan Gym -->
+        <div class="project-card glass-card">
+          <div class="project-info">
+            <h3>Maidaan Gym</h3>
+            <p>A flagship-grade web presence for an elite athletic facility. Designed for high-performance visual impact and seamless member inquiry flow.</p>
+            <div class="project-tags">
+              <span>Online Presence</span>
+              <span>Fitness Brand</span>
+              <span>Premium Tech</span>
+            </div>
+            <a href="https://spikor123.github.io/maidaanmaa/" target="_blank" class="project-link">View Project Details →</a>
+          </div>
+          <div class="project-visual">
+            <!-- Professional placeholder for a gym aesthetic -->
+            <div class="visual-placeholder gym-vibe">
+              <div class="vibe-icon">💪</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Services ────────────────────────────────────────────────────── -->
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="section-badge">02 — OUR FOCUS</div>
+      <div class="service-grid">
+        <div class="service-item glass-blur">
+          <div class="service-num">01</div>
+          <h4>The Digital Launch</h4>
+          <p>We transform your offline accomplishments into a global online presence with zero friction.</p>
+        </div>
+        <div class="service-item glass-blur">
+          <div class="service-num">02</div>
+          <h4>Premium Branding</h4>
+          <p>Every pixel is engineered to reflect your standard of excellence to every visitor.</p>
+        </div>
+        <div class="service-item glass-blur">
+          <div class="service-num">03</div>
+          <h4>Personal Portfolios</h4>
+          <p>Professional hubs designed for high-calibre people to stand out and appear verified online.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Contact Section (Bridge to Gmail) ────────────────────────────── -->
+  <section id="contact" class="contact-section">
+    <div class="container small-container">
+      <div class="form-card glass-card">
+        <div class="form-header">
+          <h2>Start a <span class="accent">Project.</span></h2>
+          <p>Tell us about your flagship vision. We'll reach back to you within 24 hours.</p>
+        </div>
+        <!-- Using Formspree for easy Gmail connectivity -->
+        <form id="contactForm" action="https://formspree.io/f/xwvrzkzz" method="POST">
+          <div class="input-group">
+            <input type="text" name="name" placeholder="Full Name" required>
+            <div class="input-line"></div>
+          </div>
+          <div class="input-group">
+            <input type="email" name="email" placeholder="Email Address" required>
+            <div class="input-line"></div>
+          </div>
+          <div class="input-group">
+            <textarea name="message" placeholder="A brief about the project..." rows="5" required></textarea>
+            <div class="input-line"></div>
+          </div>
+          <button type="submit" class="submit-btn" id="submitBtn">Send Inquiry</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2026 Godspeed Digital. Flagship Quality by Design.</p>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">Twitter</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
